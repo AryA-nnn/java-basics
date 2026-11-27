@@ -4,5 +4,7 @@ This is a program that helps u print out the profile of the user by taking input
 
 # How To Run The Code
 
-``` javac Profile.java
-    java Profile ```
+``` 
+javac Profile.java
+java Profile
+ ```
