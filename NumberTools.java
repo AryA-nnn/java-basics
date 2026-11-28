@@ -12,8 +12,17 @@ public class NumberTools {
         }
     }
 
-    public static int sumUpToFormula(int n) {
+    public static long sumUpToFormula(long n) {
         return n * (n + 1) / 2;
+    }
+    public static long sumUpTo(int n){
+        long sum = 0;
+        int num = 1;
+        while ( num <= n) {
+            sum += num;
+            num++;
+        }
+        return sum;
     }
 
     public static void main(String[] args) {
@@ -35,6 +44,7 @@ public class NumberTools {
         printTable(num);
         if (num > 0) {
             System.out.println("Total: " + sumUpToFormula(num));
+            System.out.println("Total: " + sumUpTo(num));
         } else {
             System.out.println("The number is either zero or negative");
         }
